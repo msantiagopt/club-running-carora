@@ -175,13 +175,7 @@
           </div>
 
           <div class="hero-card">
-            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="60" cy="60" r="54" fill="#13235B" stroke="#F59E0B" stroke-width="5"/>
-              <circle cx="60" cy="60" r="44" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-dasharray="4 4"/>
-              <path d="M32 76L49 44L62 62L76 38L90 76" stroke="#FBBF24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="76" cy="28" r="6" fill="#DC2626"/>
-              <text x="60" y="96" text-anchor="middle" fill="#FFFFFF" font-family="Outfit, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="2">CARORA</text>
-            </svg>
+            <img class="hero-logo" src="logo.jpg?v=4" alt="Club Running Carora" />
             <h3>Gestión Transparente</h3>
             <p>Aporte mensual accesible de $${cfg.monthlyFeeUsd} USD. Cada corredor ve su historial, antigüedad y estado de solvencia en un solo lugar.</p>
             <span class="hero-card-pill">✓ Punto base: ${esc(cfg.meetingPoint)}</span>

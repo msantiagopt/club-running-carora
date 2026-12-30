@@ -136,8 +136,13 @@ button, input, select, textarea {
 }
 
 .brand-logo {
-  width: 40px;
-  height: 40px;
+  height: 44px;
+  width: auto;
+  max-width: 110px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 2px 4px;
   flex-shrink: 0;
 }
 
@@ -330,6 +335,17 @@ button, input, select, textarea {
   padding: 28px 24px;
   text-align: center;
   backdrop-filter: blur(8px);
+}
+
+.hero-logo {
+  width: 210px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 16px;
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 8px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 }
 
 .hero-card svg {
